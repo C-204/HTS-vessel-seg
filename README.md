@@ -182,16 +182,14 @@ networks. See `hts_plugin/README.md` for the API, a Quickstart example, and adap
 
 ## Data and code availability
 
-The MSD08 dataset and its HV/PV re-annotation released by VSNet are publicly available
-from the original data providers under their respective licenses. The LIRCAD and VEELA
-datasets are publicly available from their original sources. The FY dataset contains
-clinical CT scans and annotations from the First Affiliated Hospital of Fujian Medical
-University; owing to patient privacy and institutional ethics restrictions, it is not
-publicly available. Access to the FY dataset may be requested from the corresponding
-author under an approved data-use agreement and institutional ethics approval. The
-source code of HTS and the plug-and-play supervision package are available at
-https://github.com/C-204/HTS-vessel-seg (archived at https://doi.org/10.5281/zenodo.25453872) under the Apache-2.0 license. The repository
-does not redistribute any CT images or segmentation annotations.
+MSD08 and its VSNet HV/PV re-annotation, LIRCAD, and VEELA are publicly available from
+their original sources under their respective licenses. The FY dataset (clinical CT scans
+and annotations from the First Affiliated Hospital of Fujian Medical University) is not
+publicly available owing to patient privacy and institutional ethics restrictions; requests
+may be made to the corresponding author under an approved data-use agreement and ethics
+approval. The HTS code and plug-and-play supervision package are available at
+https://github.com/C-204/HTS-vessel-seg (archived at https://doi.org/10.5281/zenodo.25453872) under the Apache-2.0 license; no CT images or segmentation annotations are
+redistributed.
 
 ---
 
