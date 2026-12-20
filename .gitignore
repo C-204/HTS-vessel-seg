@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.ipynb_checkpoints/
+
+# Environments / editors
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Data, model weights, and logs (never commit patient data or large artifacts)
+*.nii
+*.nii.gz
+*.nrrd
+*.mha
+*.mhd
+*.b2nd
+*.npy
+*.npz
+*.pkl
+*.pth
+*.pt
+*.ckpt
+*.log
+
+# Local outputs
+eval_results/
+eval_results_*/
+preds3d/
+nnUNet_raw/
+nnUNet_preprocessed/
+nnUNet_results/

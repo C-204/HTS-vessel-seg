@@ -1,0 +1,9 @@
+# Core dependencies (tested with Python 3.11, PyTorch 2.7.1+cu128, cuDNN 9.7.1)
+numpy>=1.24
+scipy>=1.10
+scikit-image>=0.21
+SimpleITK>=2.2
+blosc2>=2.0
+torch>=2.0
+# nnU-Net v2 (also installs dynamic-network-architectures)
+nnunetv2==2.8.1

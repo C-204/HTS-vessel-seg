@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "A Hierarchical Topology Supervision Framework for 3D Hepatic Vessel Segmentation"
+authors:
+  - name: "C-204"
+year: 2026
+keywords:
+  - hepatic vessel segmentation
+  - thin vessels
+  - topology supervision
+  - nnU-Net
+  - medical image segmentation
+# journal / doi / author list will be updated upon publication

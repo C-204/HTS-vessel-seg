@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hts-supervision"
+version = "0.1.0"
+description = "Hierarchical Topology Supervision: plug-and-play, training-only supervision for 3D vessel segmentation (dynamic band weighting, omission targeting, dual auxiliary heads)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "numpy",
+    "scipy",
+    "scikit-image",
+]
+
+[project.optional-dependencies]
+train = ["torch>=1.13"]
+
+[tool.setuptools.packages.find]
+include = ["hts*"]
