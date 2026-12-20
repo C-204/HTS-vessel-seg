@@ -190,7 +190,7 @@ University; owing to patient privacy and institutional ethics restrictions, it i
 publicly available. Access to the FY dataset may be requested from the corresponding
 author under an approved data-use agreement and institutional ethics approval. The
 source code of HTS and the plug-and-play supervision package are available at
-https://github.com/C-204/HTS-vessel-seg (archived at [Zenodo DOI]) under the Apache-2.0 license. The repository
+https://github.com/C-204/HTS-vessel-seg (archived at https://doi.org/10.5281/zenodo.25453872) under the Apache-2.0 license. The repository
 does not redistribute any CT images or segmentation annotations.
 
 ---
